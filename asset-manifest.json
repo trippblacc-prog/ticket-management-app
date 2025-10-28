@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ticket-management-app/static/css/main.a25ec2af.css",
+    "main.js": "/ticket-management-app/static/js/main.7f506d8f.js",
+    "index.html": "/ticket-management-app/index.html",
+    "main.a25ec2af.css.map": "/ticket-management-app/static/css/main.a25ec2af.css.map",
+    "main.7f506d8f.js.map": "/ticket-management-app/static/js/main.7f506d8f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a25ec2af.css",
+    "static/js/main.7f506d8f.js"
+  ]
+}
