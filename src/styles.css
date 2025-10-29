@@ -192,7 +192,18 @@ h1, h2{
   text-align: center;
 }
 
+.features.container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 2rem;
+  gap: 1.5rem;
+}
+
 .feature-card {
+  flex: 1 1 250px;
+  min-width: 250px;
+  max-width: 320px;
   background: #fff;
   border-radius: 16px;
   box-shadow: 0 6px 12px rgba(0,0,0,0.08);
